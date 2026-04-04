@@ -1,303 +1,1650 @@
 [
-{
-"Brand": "Trina",
-"Model / Series": "N-type A grade",
-"Power Capacity (Watts)": "610W",
-"Type / Technology": "N-type",
-"Price in PKR (Per Panel)": "PKR 25,620"
-},
-{
-"Brand": "Osda Energy",
-"Model / Series": "Tier 1 A grade",
-"Power Capacity (Watts)": "585W",
-"Type / Technology": "N-type",
-"Price in PKR (Per Panel)": "PKR 23,400"
-},
-{
-"Brand": "ZN Shine",
-"Model / Series": "A grade bifacial",
-"Power Capacity (Watts)": "585W",
-"Type / Technology": "Bifacial",
-"Price in PKR (Per Panel)": "PKR 22,522"
-},
-{
-"Brand": "Maysun",
-"Model / Series": "A grade",
-"Power Capacity (Watts)": "615W",
-"Type / Technology": "A grade",
-"Price in PKR (Per Panel)": "PKR 23,985"
-},
-{
-"Brand": "RENA",
-"Model / Series": "Bifacial N-type A grade",
-"Power Capacity (Watts)": "585W",
-"Type / Technology": "Bifacial N-type",
-"Price in PKR (Per Panel)": "PKR 24,277"
-},
-{
-"Brand": "Huasun",
-"Model / Series": "N/A",
-"Power Capacity (Watts)": "710W",
-"Type / Technology": "Unknown",
-"Price in PKR (Per Panel)": "PKR 28,400"
-},
-{
-"Brand": "Astro Energy",
-"Model / Series": "N-type Bifacial",
-"Power Capacity (Watts)": "585W",
-"Type / Technology": "N-type Bifacial",
-"Price in PKR (Per Panel)": "PKR 24,570"
-},
-{
-"Brand": "Astro Energy",
-"Model / Series": "N-type Bifacial",
-"Power Capacity (Watts)": "605W",
-"Type / Technology": "N-type Bifacial",
-"Price in PKR (Per Panel)": "PKR 24,805"
-},
-{
-"Brand": "Astro Energy",
-"Model / Series": "N-type Bifacial",
-"Power Capacity (Watts)": "610W",
-"Type / Technology": "N-type Bifacial",
-"Price in PKR (Per Panel)": "PKR 25,010"
-},
-{
-"Brand": "Longi",
-"Model / Series": "Hi-Mo 6 Single Glass",
-"Power Capacity (Watts)": "565-585W",
-"Type / Technology": "Monocrystalline",
-"Price in PKR (Per Panel)": "PKR 42 per watt"
-},
-{
-"Brand": "Longi",
-"Model / Series": "Hi-Mo 7 Bifacial",
-"Power Capacity (Watts)": "585W",
-"Type / Technology": "N-type Bifacial",
-"Price in PKR (Per Panel)": "PKR 24,863"
-},
-{
-"Brand": "Longi",
-"Model / Series": "Hi-Mo 7 Double Glass",
-"Power Capacity (Watts)": "610W",
-"Type / Technology": "N-type Double Glass",
-"Price in PKR (Per Panel)": "PKR 25,925"
-},
-{
-"Brand": "Longi",
-"Model / Series": "Himo X10 HPBC 2.0 Double Technology",
-"Power Capacity (Watts)": "645W",
-"Type / Technology": "HPBC",
-"Price in PKR (Per Panel)": "PKR 27,735"
-},
-{
-"Brand": "Longi",
-"Model / Series": "Himo X10 HPBC 2.0 Monofacial",
-"Power Capacity (Watts)": "640W",
-"Type / Technology": "HPBC Monofacial",
-"Price in PKR (Per Panel)": "PKR 27,200"
-},
-{
-"Brand": "JA Solar",
-"Model / Series": "N-type Bifacial",
-"Power Capacity (Watts)": "585W",
-"Type / Technology": "N-type Bifacial",
-"Price in PKR (Per Panel)": "PKR 24,570"
-},
-{
-"Brand": "JA Solar",
-"Model / Series": "N-type Bifacial",
-"Power Capacity (Watts)": "610W",
-"Type / Technology": "N-type Bifacial",
-"Price in PKR (Per Panel)": "PKR 25,620"
-},
-{
-"Brand": "JA Solar",
-"Model / Series": "Single Glass A grade",
-"Power Capacity (Watts)": "550W",
-"Type / Technology": "Monofacial",
-"Price in PKR (Per Panel)": "PKR 14,850"
-},
-{
-"Brand": "JA Solar",
-"Model / Series": "Single Glass",
-"Power Capacity (Watts)": "565W",
-"Type / Technology": "Monofacial",
-"Price in PKR (Per Panel)": "PKR 15,255"
-},
-{
-"Brand": "JA Solar",
-"Model / Series": "Bifacial",
-"Power Capacity (Watts)": "710W",
-"Type / Technology": "Bifacial",
-"Price in PKR (Per Panel)": "PKR 29,820"
-},
-{
-"Brand": "Jinko",
-"Model / Series": "N type Monofacial",
-"Power Capacity (Watts)": "585W",
-"Type / Technology": "N-type Monofacial",
-"Price in PKR (Per Panel)": "PKR 25,450"
-},
-{
-"Brand": "Jinko",
-"Model / Series": "N type Bifacial",
-"Power Capacity (Watts)": "585W",
-"Type / Technology": "N-type Bifacial",
-"Price in PKR (Per Panel)": "PKR 25,880"
-},
-{
-"Brand": "Jinko",
-"Model / Series": "20x type A grade",
-"Power Capacity (Watts)": "635W",
-"Type / Technology": "Unknown",
-"Price in PKR (Per Panel)": "PKR 27,900"
-},
-{
-"Brand": "Jinko",
-"Model / Series": "Hot 3 type",
-"Power Capacity (Watts)": "720W",
-"Type / Technology": "Unknown",
-"Price in PKR (Per Panel)": "PKR 32,400"
-},
-{
-"Brand": "Canadian Solar",
-"Model / Series": "Topcon",
-"Power Capacity (Watts)": "585W",
-"Type / Technology": "TOPCON N-type",
-"Price in PKR (Per Panel)": "PKR 25,740"
-},
-{
-"Brand": "Canadian Solar",
-"Model / Series": "HJT",
-"Power Capacity (Watts)": "650W",
-"Type / Technology": "HJT",
-"Price in PKR (Per Panel)": "PKR 28,275"
-},
-{
-"Brand": "Canadian Solar",
-"Model / Series": "TOPCON",
-"Power Capacity (Watts)": "710W",
-"Type / Technology": "TOPCON",
-"Price in PKR (Per Panel)": "PKR 31,240"
-},
-{
-"Brand": "Canadian Solar",
-"Model / Series": "TOPCON N Type Bifacial",
-"Power Capacity (Watts)": "615W",
-"Type / Technology": "N-type Bifacial",
-"Price in PKR (Per Panel)": "PKR 26,750"
-},
-{
-"Brand": "Canadian Solar",
-"Model / Series": "TOPCON N Type Bifacial",
-"Power Capacity (Watts)": "610W",
-"Type / Technology": "N-type Bifacial",
-"Price in PKR (Per Panel)": "PKR 26,535"
-},
-{
-"Brand": "Astronergy",
-"Model / Series": "N-type Bifacial",
-"Power Capacity (Watts)": "585W",
-"Type / Technology": "N-type Bifacial",
-"Price in PKR (Per Panel)": "PKR 24,453"
-},
-{
-"Brand": "Astronergy",
-"Model / Series": "N-type Bifacial",
-"Power Capacity (Watts)": "605W",
-"Type / Technology": "N-type Bifacial",
-"Price in PKR (Per Panel)": "PKR 25,290"
-},
-{
-"Brand": "Astronergy",
-"Model / Series": "N-type Bifacial",
-"Power Capacity (Watts)": "615W",
-"Type / Technology": "N-type Bifacial",
-"Price in PKR (Per Panel)": "PKR 26,322"
-},
-{
-"Brand": "Astronergy",
-"Model / Series": "N-type Bifacial",
-"Power Capacity (Watts)": "620W",
-"Type / Technology": "N-type Bifacial",
-"Price in PKR (Per Panel)": "PKR 26,536"
-},
-{
-"Brand": "Canadian Solar",
-"Model / Series": "Bifacial",
-"Power Capacity (Watts)": "580W",
-"Type / Technology": "Bifacial",
-"Price in PKR (Per Panel)": "PKR 26,450"
-},
-{
-"Brand": "Canadian Solar",
-"Model / Series": "Bifacial",
-"Power Capacity (Watts)": "585W",
-"Type / Technology": "Bifacial",
-"Price in PKR (Per Panel)": "PKR 26,675"
-},
-{
-"Brand": "Canadian Solar",
-"Model / Series": "Bifacial",
-"Power Capacity (Watts)": "590W",
-"Type / Technology": "Bifacial",
-"Price in PKR (Per Panel)": "PKR 26,904"
-},
-{
-"Brand": "Canadian Solar",
-"Model / Series": "Bifacial",
-"Power Capacity (Watts)": "615W",
-"Type / Technology": "Bifacial",
-"Price in PKR (Per Panel)": "PKR 28,045"
-},
-{
-"Brand": "JA Solar",
-"Model / Series": "Deep Blue 3 Pro Bifacial",
-"Power Capacity (Watts)": "585W",
-"Type / Technology": "Bifacial",
-"Price in PKR (Per Panel)": "PKR 24,662"
-},
-{
-"Brand": "JA Solar",
-"Model / Series": "Deep Blue 3 Pro Bifacial",
-"Power Capacity (Watts)": "590W",
-"Type / Technology": "Bifacial",
-"Price in PKR (Per Panel)": "PKR 24,662"
-},
-{
-"Brand": "JA Solar",
-"Model / Series": "Deep Blue 4 Pro Bifacial",
-"Power Capacity (Watts)": "700W",
-"Type / Technology": "Bifacial",
-"Price in PKR (Per Panel)": "PKR 26,675"
-},
-{
-"Brand": "JA Solar",
-"Model / Series": "Deep Blue 4 Pro Bifacial",
-"Power Capacity (Watts)": "720W",
-"Type / Technology": "Bifacial",
-"Price in PKR (Per Panel)": "PKR 26,675"
-},
-{
-"Brand": "Jinko",
-"Model / Series": "Tiger Neo N-Type Bifacial Dual Glass",
-"Power Capacity (Watts)": "590W",
-"Type / Technology": "N-type Bifacial",
-"Price in PKR (Per Panel)": "PKR 25,900"
-},
-{
-"Brand": "Longi",
-"Model / Series": "Himo Xio Monofacial",
-"Power Capacity (Watts)": "635W",
-"Type / Technology": "Monofacial",
-"Price in PKR (Per Panel)": "PKR 27,904"
-},
-{
-"Brand": "Longi",
-"Model / Series": "Himo Xio Monofacial",
-"Power Capacity (Watts)": "640W",
-"Type / Technology": "Monofacial",
-"Price in PKR (Per Panel)": "PKR 27,904"
-}
+  {
+    "Brand": "Longi",
+    "Model / Series": "Hi-Mo 7 (mw-7)",
+    "Power Capacity (Watts)": "560W",
+    "Type / Technology": "Unknown",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 19,140"
+  },
+  {
+    "Brand": "Longi",
+    "Model / Series": "Hi-Mo 9 (mw-9)",
+    "Power Capacity (Watts)": "565W",
+    "Type / Technology": "Unknown",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 19,431"
+  },
+  {
+    "Brand": "Longi",
+    "Model / Series": "Hi-Mo 7 (mw-7)",
+    "Power Capacity (Watts)": "605W",
+    "Type / Technology": "Unknown",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 19,965"
+  },
+  {
+    "Brand": "Longi",
+    "Model / Series": "Hi-Mo 7 (mw-7)",
+    "Power Capacity (Watts)": "610W",
+    "Type / Technology": "Unknown",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 20,130 - 20,315"
+  },
+  {
+    "Brand": "Longi",
+    "Model / Series": "Hi-Mo 7 (mw-7)",
+    "Power Capacity (Watts)": "635W",
+    "Type / Technology": "Unknown",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 20,615 - 24,785"
+  },
+  {
+    "Brand": "Longi",
+    "Model / Series": "Hi-Mo 7 (mw-7)",
+    "Power Capacity (Watts)": "645W",
+    "Type / Technology": "Unknown",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 21,015 - 25,800"
+  },
+  {
+    "Brand": "Longi",
+    "Model / Series": "Hi-Mo 7 (mw-7)",
+    "Power Capacity (Watts)": "710W",
+    "Type / Technology": "Unknown",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 21,315"
+  },
+  {
+    "Brand": "Longi",
+    "Model / Series": "Hi-Mo 7 (mw-7)",
+    "Power Capacity (Watts)": "725W",
+    "Type / Technology": "Unknown",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 21,615"
+  },
+  {
+    "Brand": "Longi",
+    "Model / Series": "Hi-Mo 7 (mw-7)",
+    "Power Capacity (Watts)": "740W",
+    "Type / Technology": "Unknown",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 21,915"
+  },
+  {
+    "Brand": "Longi",
+    "Model / Series": "Hi-Mo 7 (mw-7)",
+    "Power Capacity (Watts)": "755W",
+    "Type / Technology": "Unknown",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 22,215"
+  },
+  {
+    "Brand": "Longi",
+    "Model / Series": "Hi-Mo 7 (mw-7)",
+    "Power Capacity (Watts)": "770W",
+    "Type / Technology": "Unknown",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 22,515"
+  },
+  {
+    "Brand": "Longi",
+    "Model / Series": "Hi-Mo 7 (mw-7)",
+    "Power Capacity (Watts)": "785W",
+    "Type / Technology": "Unknown",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 22,815"
+  },
+  {
+    "Brand": "Longi",
+    "Model / Series": "Hi-Mo 7 (mw-7)",
+    "Power Capacity (Watts)": "800W",
+    "Type / Technology": "Unknown",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 23,115"
+  },
+  {
+    "Brand": "Longi",
+    "Model / Series": "Hi-Mo 7 (mw-7)",
+    "Power Capacity (Watts)": "815W",
+    "Type / Technology": "Unknown",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 23,415"
+  },
+  {
+    "Brand": "Longi",
+    "Model / Series": "Hi-Mo 7 (mw-7)",
+    "Power Capacity (Watts)": "830W",
+    "Type / Technology": "Unknown",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 23,715"
+  },
+  {
+    "Brand": "Longi",
+    "Model / Series": "Hi-Mo 7 (mw-7)",
+    "Power Capacity (Watts)": "845W",
+    "Type / Technology": "Unknown",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 24,015"
+  },
+  {
+    "Brand": "Longi",
+    "Model / Series": "Hi-Mo 7 (mw-7)",
+    "Power Capacity (Watts)": "860W",
+    "Type / Technology": "Unknown",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 24,315"
+  },
+  {
+    "Brand": "Longi",
+    "Model / Series": "Hi-Mo 7 (mw-7)",
+    "Power Capacity (Watts)": "875W",
+    "Type / Technology": "Unknown",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 24,615"
+  },
+  {
+    "Brand": "Longi",
+    "Model / Series": "Hi-Mo 7 (mw-7)",
+    "Power Capacity (Watts)": "890W",
+    "Type / Technology": "Unknown",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 24,915"
+  },
+  {
+    "Brand": "Longi",
+    "Model / Series": "Hi-Mo 7 (mw-7)",
+    "Power Capacity (Watts)": "905W",
+    "Type / Technology": "Unknown",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 25,215"
+  },
+  {
+    "Brand": "Longi",
+    "Model / Series": "Hi-Mo 7 (mw-7)",
+    "Power Capacity (Watts)": "920W",
+    "Type / Technology": "Unknown",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 25,515"
+  },
+  {
+    "Brand": "Longi",
+    "Model / Series": "Hi-Mo 7 (mw-7)",
+    "Power Capacity (Watts)": "935W",
+    "Type / Technology": "Unknown",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 25,815"
+  },
+  {
+    "Brand": "Longi",
+    "Model / Series": "Hi-Mo 7 (mw-7)",
+    "Power Capacity (Watts)": "950W",
+    "Type / Technology": "Unknown",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 26,115"
+  },
+  {
+    "Brand": "Longi",
+    "Model / Series": "Hi-Mo 7 (mw-7)",
+    "Power Capacity (Watts)": "965W",
+    "Type / Technology": "Unknown",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 26,415"
+  },
+  {
+    "Brand": "Longi",
+    "Model / Series": "Hi-Mo 7 (mw-7)",
+    "Power Capacity (Watts)": "980W",
+    "Type / Technology": "Unknown",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 26,715"
+  },
+  {
+    "Brand": "Longi",
+    "Model / Series": "Hi-Mo 7 (mw-7)",
+    "Power Capacity (Watts)": "1000W",
+    "Type / Technology": "Unknown",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 27,015"
+  },
+  {
+    "Brand": "Longi",
+    "Model / Series": "Hi-Mo 7 (mw-7)",
+    "Power Capacity (Watts)": "1025W",
+    "Type / Technology": "Unknown",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 27,315"
+  },
+  {
+    "Brand": "Longi",
+    "Model / Series": "Hi-Mo 7 (mw-7)",
+    "Power Capacity (Watts)": "1050W",
+    "Type / Technology": "Unknown",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 27,615"
+  },
+  {
+    "Brand": "Longi",
+    "Model / Series": "Hi-Mo 7 (mw-7)",
+    "Power Capacity (Watts)": "1080W",
+    "Type / Technology": "Unknown",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 27,915"
+  },
+  {
+    "Brand": "Longi",
+    "Model / Series": "Hi-Mo 7 (mw-7)",
+    "Power Capacity (Watts)": "1105W",
+    "Type / Technology": "Unknown",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 28,215"
+  },
+  {
+    "Brand": "Longi",
+    "Model / Series": "Hi-Mo 7 (mw-7)",
+    "Power Capacity (Watts)": "1120W",
+    "Type / Technology": "Unknown",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 28,515"
+  },
+  {
+    "Brand": "Longi",
+    "Model / Series": "Hi-Mo 7 (mw-7)",
+    "Power Capacity (Watts)": "1150W",
+    "Type / Technology": "Unknown",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 28,815"
+  },
+  {
+    "Brand": "Longi",
+    "Model / Series": "Hi-Mo 7 (mw-7)",
+    "Power Capacity (Watts)": "1180W",
+    "Type / Technology": "Unknown",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 29,115"
+  },
+  {
+    "Brand": "Longi",
+    "Model / Series": "Hi-Mo 7 (mw-7)",
+    "Power Capacity (Watts)": "1205W",
+    "Type / Technology": "Unknown",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 29,415"
+  },
+  {
+    "Brand": "Longi",
+    "Model / Series": "Hi-Mo 7 (mw-7)",
+    "Power Capacity (Watts)": "1230W",
+    "Type / Technology": "Unknown",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 29,715"
+  },
+  {
+    "Brand": "Longi",
+    "Model / Series": "Hi-Mo 7 (mw-7)",
+    "Power Capacity (Watts)": "1265W",
+    "Type / Technology": "Unknown",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 30,015"
+  },
+  {
+    "Brand": "Longi",
+    "Model / Series": "Hi-Mo 7 (mw-7)",
+    "Power Capacity (Watts)": "1300W",
+    "Type / Technology": "Unknown",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 30,315"
+  },
+  {
+    "Brand": "Longi",
+    "Model / Series": "Hi-Mo 7 (mw-7)",
+    "Power Capacity (Watts)": "1335W",
+    "Type / Technology": "Unknown",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 30,615"
+  },
+  {
+    "Brand": "Longi",
+    "Model / Series": "Hi-Mo 7 (mw-7)",
+    "Power Capacity (Watts)": "1370W",
+    "Type / Technology": "Unknown",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 30,915"
+  },
+  {
+    "Brand": "Longi",
+    "Model / Series": "Hi-Mo 7 (mw-7)",
+    "Power Capacity (Watts)": "1405W",
+    "Type / Technology": "Unknown",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 31,215"
+  },
+  {
+    "Brand": "Longi",
+    "Model / Series": "Hi-Mo 7 (mw-7)",
+    "Power Capacity (Watts)": "1430W",
+    "Type / Technology": "Unknown",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 31,515"
+  },
+  {
+    "Brand": "Longi",
+    "Model / Series": "Hi-Mo 7 (mw-7)",
+    "Power Capacity (Watts)": "1465W",
+    "Type / Technology": "Unknown",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 31,815"
+  },
+  {
+    "Brand": "Longi",
+    "Model / Series": "Hi-Mo 7 (mw-7)",
+    "Power Capacity (Watts)": "1500W",
+    "Type / Technology": "Unknown",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 32,115"
+  },
+  {
+    "Brand": "Longi",
+    "Model / Series": "Hi-Mo 7 (mw-7)",
+    "Power Capacity (Watts)": "1535W",
+    "Type / Technology": "Unknown",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 32,415"
+  },
+  {
+    "Brand": "Longi",
+    "Model / Series": "Hi-Mo 7 (mw-7)",
+    "Power Capacity (Watts)": "1570W",
+    "Type / Technology": "Unknown",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 32,715"
+  },
+  {
+    "Brand": "Longi",
+    "Model / Series": "Hi-Mo 7 (mw-7)",
+    "Power Capacity (Watts)": "1605W",
+    "Type / Technology": "Unknown",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 33,015"
+  },
+  {
+    "Brand": "Longi",
+    "Model / Series": "Hi-Mo 7 (mw-7)",
+    "Power Capacity (Watts)": "1640W",
+    "Type / Technology": "Unknown",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 33,315"
+  },
+  {
+    "Brand": "Longi",
+    "Model / Series": "Hi-Mo 7 (mw-7)",
+    "Power Capacity (Watts)": "1675W",
+    "Type / Technology": "Unknown",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 33,615"
+  },
+  {
+    "Brand": "Longi",
+    "Model / Series": "Hi-Mo 7 (mw-7)",
+    "Power Capacity (Watts)": "1710W",
+    "Type / Technology": "Unknown",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 33,915"
+  },
+  {
+    "Brand": "Longi",
+    "Model / Series": "Hi-Mo 7 (mw-7)",
+    "Power Capacity (Watts)": "1745W",
+    "Type / Technology": "Unknown",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 34,215"
+  },
+  {
+    "Brand": "Longi",
+    "Model / Series": "Hi-Mo 7 (mw-7)",
+    "Power Capacity (Watts)": "1780W",
+    "Type / Technology": "Unknown",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 34,515"
+  },
+  {
+    "Brand": "Longi",
+    "Model / Series": "Hi-Mo 7 (mw-7)",
+    "Power Capacity (Watts)": "1815W",
+    "Type / Technology": "Unknown",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 34,815"
+  },
+  {
+    "Brand": "Longi",
+    "Model / Series": "Hi-Mo 7 (mw-7)",
+    "Power Capacity (Watts)": "1850W",
+    "Type / Technology": "Unknown",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 35,115"
+  },
+  {
+    "Brand": "Longi",
+    "Model / Series": "Hi-Mo 7 (mw-7)",
+    "Power Capacity (Watts)": "1885W",
+    "Type / Technology": "Unknown",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 35,415"
+  },
+  {
+    "Brand": "Longi",
+    "Model / Series": "Hi-Mo 7 (mw-7)",
+    "Power Capacity (Watts)": "1920W",
+    "Type / Technology": "Unknown",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 35,715"
+  },
+  {
+    "Brand": "Longi",
+    "Model / Series": "Hi-Mo 7 (mw-7)",
+    "Power Capacity (Watts)": "1955W",
+    "Type / Technology": "Unknown",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 36,015"
+  },
+  {
+    "Brand": "Longi",
+    "Model / Series": "Hi-Mo 7 (mw-7)",
+    "Power Capacity (Watts)": "1988W",
+    "Type / Technology": "Unknown",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 36,315"
+  },
+  {
+    "Brand": "Longi",
+    "Model / Series": "Hi-Mo 7 (mw-7)",
+    "Power Capacity (Watts)": "2020W",
+    "Type / Technology": "Unknown",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 36,615"
+  },
+  {
+    "Brand": "Longi",
+    "Model / Series": "Hi-Mo 7 (mw-7)",
+    "Power Capacity (Watts)": "2055W",
+    "Type / Technology": "Unknown",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 36,915"
+  },
+  {
+    "Brand": "Longi",
+    "Model / Series": "Hi-Mo 7 (mw-7)",
+    "Power Capacity (Watts)": "2090W",
+    "Type / Technology": "Unknown",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 37,215"
+  },
+  {
+    "Brand": "Longi",
+    "Model / Series": "Hi-Mo 7 (mw-7)",
+    "Power Capacity (Watts)": "2125W",
+    "Type / Technology": "Unknown",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 37,515"
+  },
+  {
+    "Brand": "Longi",
+    "Model / Series": "Hi-Mo 7 (mw-7)",
+    "Power Capacity (Watts)": "2160W",
+    "Type / Technology": "Unknown",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 37,815"
+  },
+  {
+    "Brand": "Longi",
+    "Model / Series": "Hi-Mo 7 (mw-7)",
+    "Power Capacity (Watts)": "2195W",
+    "Type / Technology": "Unknown",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 38,115"
+  },
+  {
+    "Brand": "Longi",
+    "Model / Series": "Hi-Mo 7 (mw-7)",
+    "Power Capacity (Watts)": "2230W",
+    "Type / Technology": "Unknown",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 38,415"
+  },
+  {
+    "Brand": "Longi",
+    "Model / Series": "Hi-Mo 7 (mw-7)",
+    "Power Capacity (Watts)": "2265W",
+    "Type / Technology": "Unknown",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 38,715"
+  },
+  {
+    "Brand": "Longi",
+    "Model / Series": "Hi-Mo 7 (mw-7)",
+    "Power Capacity (Watts)": "2300W",
+    "Type / Technology": "Unknown",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 39,015"
+  },
+  {
+    "Brand": "Longi",
+    "Model / Series": "Hi-Mo 7 (mw-7)",
+    "Power Capacity (Watts)": "2335W",
+    "Type / Technology": "Unknown",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 39,315"
+  },
+  {
+    "Brand": "Longi",
+    "Model / Series": "Hi-Mo 7 (mw-7)",
+    "Power Capacity (Watts)": "2370W",
+    "Type / Technology": "Unknown",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 39,615"
+  },
+  {
+    "Brand": "Longi",
+    "Model / Series": "Hi-Mo 7 (mw-7)",
+    "Power Capacity (Watts)": "2405W",
+    "Type / Technology": "Unknown",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 39,915"
+  },
+  {
+    "Brand": "Longi",
+    "Model / Series": "Hi-Mo 7 (mw-7)",
+    "Power Capacity (Watts)": "2430W",
+    "Type / Technology": "Unknown",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 40,215"
+  },
+  {
+    "Brand": "Longi",
+    "Model / Series": "Hi-Mo 7 (mw-7)",
+    "Power Capacity (Watts)": "2465W",
+    "Type / Technology": "Unknown",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 40,515"
+  },
+  {
+    "Brand": "Longi",
+    "Model / Series": "Hi-Mo 7 (mw-7)",
+    "Power Capacity (Watts)": "2500W",
+    "Type / Technology": "Unknown",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 40,815"
+  },
+  {
+    "Brand": "Longi",
+    "Model / Series": "Hi-Mo 7 (mw-7)",
+    "Power Capacity (Watts)": "2535W",
+    "Type / Technology": "Unknown",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 41,115"
+  },
+  {
+    "Brand": "Longi",
+    "Model / Series": "Hi-Mo 7 (mw-7)",
+    "Power Capacity (Watts)": "2570W",
+    "Type / Technology": "Unknown",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 41,415"
+  },
+  {
+    "Brand": "Longi",
+    "Model / Series": "Hi-Mo 7 (mw-7)",
+    "Power Capacity (Watts)": "2605W",
+    "Type / Technology": "Unknown",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 41,715"
+  },
+  {
+    "Brand": "Longi",
+    "Model / Series": "Hi-Mo 7 (mw-7)",
+    "Power Capacity (Watts)": "2630W",
+    "Type / Technology": "Unknown",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 42,015"
+  },
+  {
+    "Brand": "Longi",
+    "Model / Series": "Hi-Mo 7 (mw-7)",
+    "Power Capacity (Watts)": "2665W",
+    "Type / Technology": "Unknown",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 42,315"
+  },
+  {
+    "Brand": "Longi",
+    "Model / Series": "Hi-Mo 7 (mw-7)",
+    "Power Capacity (Watts)": "2700W",
+    "Type / Technology": "Unknown",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 42,615"
+  },
+  {
+    "Brand": "Longi",
+    "Model / Series": "Hi-Mo 7 (mw-7)",
+    "Power Capacity (Watts)": "2735W",
+    "Type / Technology": "Unknown",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 42,915"
+  },
+  {
+    "Brand": "Longi",
+    "Model / Series": "Hi-Mo 7 (mw-7)",
+    "Power Capacity (Watts)": "2770W",
+    "Type / Technology": "Unknown",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 43,215"
+  },
+  {
+    "Brand": "Longi",
+    "Model / Series": "Hi-Mo 7 (mw-7)",
+    "Power Capacity (Watts)": "2805W",
+    "Type / Technology": "Unknown",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 43,515"
+  },
+  {
+    "Brand": "Longi",
+    "Model / Series": "Hi-Mo 7 (mw-7)",
+    "Power Capacity (Watts)": "2830W",
+    "Type / Technology": "Unknown",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 43,815"
+  },
+  {
+    "Brand": "Longi",
+    "Model / Series": "Hi-Mo 7 (mw-7)",
+    "Power Capacity (Watts)": "2865W",
+    "Type / Technology": "Unknown",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 44,115"
+  },
+  {
+    "Brand": "Longi",
+    "Model / Series": "Hi-Mo 7 (mw-7)",
+    "Power Capacity (Watts)": "2900W",
+    "Type / Technology": "Unknown",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 44,415"
+  },
+  {
+    "Brand": "Jinko",
+    "Model / Series": "N-type Bifacial",
+    "Power Capacity (Watts)": "580W",
+    "Type / Technology": "N-type Bifacial",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 18,560"
+  },
+  {
+    "Brand": "Jinko",
+    "Model / Series": "Unknown",
+    "Power Capacity (Watts)": "590W",
+    "Type / Technology": "Unknown",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 19,322"
+  },
+  {
+    "Brand": "Jinko",
+    "Model / Series": "Unknown",
+    "Power Capacity (Watts)": "615W",
+    "Type / Technology": "Unknown",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 20,414"
+  },
+  {
+    "Brand": "Canadian",
+    "Model / Series": "N-type",
+    "Power Capacity (Watts)": "580W",
+    "Type / Technology": "N-type",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 19,285"
+  },
+  {
+    "Brand": "Canadian",
+    "Model / Series": "N-type",
+    "Power Capacity (Watts)": "585W",
+    "Type / Technology": "N-type",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 19,597 - 19,775"
+  },
+  {
+    "Brand": "Canadian",
+    "Model / Series": "N-type",
+    "Power Capacity (Watts)": "590W",
+    "Type / Technology": "N-type",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 19,470"
+  },
+  {
+    "Brand": "JA",
+    "Model / Series": "N-type Bifacial",
+    "Power Capacity (Watts)": "575W",
+    "Type / Technology": "N-type Bifacial",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 19,692"
+  },
+  {
+    "Brand": "JA",
+    "Model / Series": "N-type Bifacial",
+    "Power Capacity (Watts)": "590W",
+    "Type / Technology": "N-type Bifacial",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 17,552"
+  },
+  {
+    "Brand": "JA",
+    "Model / Series": "N-type Bifacial",
+    "Power Capacity (Watts)": "705W",
+    "Type / Technology": "N-type Bifacial",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 23,617"
+  },
+  {
+    "Brand": "Astronergy",
+    "Model / Series": "Bifacial",
+    "Power Capacity (Watts)": "610W",
+    "Type / Technology": "Bifacial",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 18,147"
+  },
+  {
+    "Brand": "Astronergy",
+    "Model / Series": "Bifacial",
+    "Power Capacity (Watts)": "565W",
+    "Type / Technology": "Bifacial",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 17,403"
+  },
+  {
+    "Brand": "RSIEN",
+    "Model / Series": "Bifacial",
+    "Power Capacity (Watts)": "585W",
+    "Type / Technology": "Bifacial",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 16,380"
+  },
+  {
+    "Brand": "CODA",
+    "Model / Series": "Bifacial",
+    "Power Capacity (Watts)": "580W",
+    "Type / Technology": "Bifacial",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 16,820"
+  },
+  {
+    "Brand": "Trina",
+    "Model / Series": "N-type A grade",
+    "Power Capacity (Watts)": "610W",
+    "Type / Technology": "N-type",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 25,620"
+  },
+  {
+    "Brand": "Osda Energy",
+    "Model / Series": "Tier 1 A grade",
+    "Power Capacity (Watts)": "585W",
+    "Type / Technology": "N-type",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 23,400"
+  },
+  {
+    "Brand": "ZN Shine",
+    "Model / Series": "A grade bifacial",
+    "Power Capacity (Watts)": "585W",
+    "Type / Technology": "Bifacial",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 22,522"
+  },
+  {
+    "Brand": "Maysun",
+    "Model / Series": "A grade",
+    "Power Capacity (Watts)": "615W",
+    "Type / Technology": "Unknown",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 23,985"
+  },
+  {
+    "Brand": "RENA",
+    "Model / Series": "Bifacial N-type A grade",
+    "Power Capacity (Watts)": "585W",
+    "Type / Technology": "Bifacial N-type",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 24,277"
+  },
+  {
+    "Brand": "Huasun",
+    "Model / Series": "Unknown",
+    "Power Capacity (Watts)": "710W",
+    "Type / Technology": "Unknown",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 28,400"
+  },
+  {
+    "Brand": "Astro Energy",
+    "Model / Series": "N-type Bifacial",
+    "Power Capacity (Watts)": "585W",
+    "Type / Technology": "N-type Bifacial",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 24,570"
+  },
+  {
+    "Brand": "Astro Energy",
+    "Model / Series": "N-type Bifacial",
+    "Power Capacity (Watts)": "605W",
+    "Type / Technology": "N-type Bifacial",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 24,805"
+  },
+  {
+    "Brand": "Astro Energy",
+    "Model / Series": "N-type Bifacial",
+    "Power Capacity (Watts)": "610W",
+    "Type / Technology": "N-type Bifacial",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 25,010"
+  },
+  {
+    "Brand": "Longi",
+    "Model / Series": "Hi-Mo 6 Single Glass",
+    "Power Capacity (Watts)": "565W",
+    "Type / Technology": "Monocrystalline",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 23,730"
+  },
+  {
+    "Brand": "Longi",
+    "Model / Series": "Hi-Mo 6 Single Glass",
+    "Power Capacity (Watts)": "575W",
+    "Type / Technology": "Monocrystalline",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 24,150"
+  },
+  {
+    "Brand": "Longi",
+    "Model / Series": "Hi-Mo 6 Single Glass",
+    "Power Capacity (Watts)": "580W",
+    "Type / Technology": "Monocrystalline",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 24,360"
+  },
+  {
+    "Brand": "Longi",
+    "Model / Series": "Hi-Mo 6 Single Glass",
+    "Power Capacity (Watts)": "585W",
+    "Type / Technology": "Monocrystalline",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 24,570"
+  },
+  {
+    "Brand": "Longi",
+    "Model / Series": "Hi-Mo 7 Bifacial",
+    "Power Capacity (Watts)": "585W",
+    "Type / Technology": "N-type Bifacial",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 24,863"
+  },
+  {
+    "Brand": "Longi",
+    "Model / Series": "Hi-Mo 7 Double Glass",
+    "Power Capacity (Watts)": "610W",
+    "Type / Technology": "N-type Double Glass",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 25,925"
+  },
+  {
+    "Brand": "Longi",
+    "Model / Series": "Himo X10 HPBC 2.0 Double Technology",
+    "Power Capacity (Watts)": "645W",
+    "Type / Technology": "HPBC",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 27,735"
+  },
+  {
+    "Brand": "Longi",
+    "Model / Series": "Himo X10 HPBC 2.0 Monofacial",
+    "Power Capacity (Watts)": "640W",
+    "Type / Technology": "HPBC Monofacial",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 27,200"
+  },
+  {
+    "Brand": "JA Solar",
+    "Model / Series": "N-type Bifacial",
+    "Power Capacity (Watts)": "585W",
+    "Type / Technology": "N-type Bifacial",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 24,570"
+  },
+  {
+    "Brand": "JA Solar",
+    "Model / Series": "N-type Bifacial",
+    "Power Capacity (Watts)": "610W",
+    "Type / Technology": "N-type Bifacial",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 25,620"
+  },
+  {
+    "Brand": "JA Solar",
+    "Model / Series": "Single Glass A grade",
+    "Power Capacity (Watts)": "550W",
+    "Type / Technology": "Monofacial",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 14,850"
+  },
+  {
+    "Brand": "JA Solar",
+    "Model / Series": "Single Glass",
+    "Power Capacity (Watts)": "565W",
+    "Type / Technology": "Monofacial",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 15,255"
+  },
+  {
+    "Brand": "JA Solar",
+    "Model / Series": "Bifacial",
+    "Power Capacity (Watts)": "710W",
+    "Type / Technology": "Bifacial",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 29,820"
+  },
+  {
+    "Brand": "Jinko",
+    "Model / Series": "N type Monofacial",
+    "Power Capacity (Watts)": "585W",
+    "Type / Technology": "N-type Monofacial",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 25,450"
+  },
+  {
+    "Brand": "Jinko",
+    "Model / Series": "N type Bifacial",
+    "Power Capacity (Watts)": "585W",
+    "Type / Technology": "N-type Bifacial",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 25,880"
+  },
+  {
+    "Brand": "Jinko",
+    "Model / Series": "20x type A grade",
+    "Power Capacity (Watts)": "635W",
+    "Type / Technology": "Unknown",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 27,900"
+  },
+  {
+    "Brand": "Jinko",
+    "Model / Series": "Hot 3 type",
+    "Power Capacity (Watts)": "720W",
+    "Type / Technology": "Unknown",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 32,400"
+  },
+  {
+    "Brand": "Canadian Solar",
+    "Model / Series": "Topcon",
+    "Power Capacity (Watts)": "585W",
+    "Type / Technology": "TOPCON N-type",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 25,740"
+  },
+  {
+    "Brand": "Canadian Solar",
+    "Model / Series": "HJT",
+    "Power Capacity (Watts)": "650W",
+    "Type / Technology": "HJT",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 28,275"
+  },
+  {
+    "Brand": "Canadian Solar",
+    "Model / Series": "TOPCON",
+    "Power Capacity (Watts)": "710W",
+    "Type / Technology": "TOPCON",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 31,240"
+  },
+  {
+    "Brand": "Canadian Solar",
+    "Model / Series": "TOPCON N Type Bifacial",
+    "Power Capacity (Watts)": "615W",
+    "Type / Technology": "N-type Bifacial",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 26,750"
+  },
+  {
+    "Brand": "Canadian Solar",
+    "Model / Series": "TOPCON N Type Bifacial",
+    "Power Capacity (Watts)": "610W",
+    "Type / Technology": "N-type Bifacial",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 26,535"
+  },
+  {
+    "Brand": "Aiko",
+    "Model / Series": "Unknown",
+    "Power Capacity (Watts)": "650W",
+    "Type / Technology": "Monofacial",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 29,475"
+  },
+  {
+    "Brand": "Aiko",
+    "Model / Series": "Unknown",
+    "Power Capacity (Watts)": "655W",
+    "Type / Technology": "Bifacial",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 26,680"
+  },
+  {
+    "Brand": "Canadian",
+    "Model / Series": "N-type Bifacial",
+    "Power Capacity (Watts)": "580W",
+    "Type / Technology": "N-type Bifacial",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 26,450"
+  },
+  {
+    "Brand": "Canadian",
+    "Model / Series": "N-type Bifacial",
+    "Power Capacity (Watts)": "635W",
+    "Type / Technology": "N-type Bifacial",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 29,210"
+  },
+  {
+    "Brand": "JA",
+    "Model / Series": "N-type Bifacial",
+    "Power Capacity (Watts)": "595W",
+    "Type / Technology": "N-type Bifacial",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 25,585"
+  },
+  {
+    "Brand": "JA",
+    "Model / Series": "N-type Bifacial",
+    "Power Capacity (Watts)": "620W",
+    "Type / Technology": "N-type Bifacial",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 26,660"
+  },
+  {
+    "Brand": "JATISW",
+    "Model / Series": "N-type Bifacial",
+    "Power Capacity (Watts)": "Unknown",
+    "Type / Technology": "N-type Bifacial",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 32,175"
+  },
+  {
+    "Brand": "Jinko",
+    "Model / Series": "Mono-Facial",
+    "Power Capacity (Watts)": "590W",
+    "Type / Technology": "Monofacial",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 27,140"
+  },
+  {
+    "Brand": "Jinko",
+    "Model / Series": "N-type Bifacial",
+    "Power Capacity (Watts)": "620W",
+    "Type / Technology": "N-type Bifacial",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 29,140"
+  },
+  {
+    "Brand": "Jinko",
+    "Model / Series": "N-type Bifacial",
+    "Power Capacity (Watts)": "630W",
+    "Type / Technology": "N-type Bifacial",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 29,610"
+  },
+  {
+    "Brand": "Jinko",
+    "Model / Series": "N-type Bifacial",
+    "Power Capacity (Watts)": "640W",
+    "Type / Technology": "N-type Bifacial",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 29,610"
+  },
+  {
+    "Brand": "Jinko",
+    "Model / Series": "N-type Bifacial",
+    "Power Capacity (Watts)": "705W",
+    "Type / Technology": "N-type Bifacial",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 31,680"
+  },
+  {
+    "Brand": "Jinko",
+    "Model / Series": "N-type Bifacial",
+    "Power Capacity (Watts)": "720W",
+    "Type / Technology": "N-type Bifacial",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 33,840"
+  },
+  {
+    "Brand": "Longi",
+    "Model / Series": "Himo x10 Bifacial",
+    "Power Capacity (Watts)": "650W",
+    "Type / Technology": "Bifacial",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 28,600"
+  },
+  {
+    "Brand": "Risen",
+    "Model / Series": "N-type Bifacial",
+    "Power Capacity (Watts)": "585W",
+    "Type / Technology": "N-type Bifacial",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 25,155"
+  },
+  {
+    "Brand": "Risen",
+    "Model / Series": "HIT Bifacial",
+    "Power Capacity (Watts)": "700W",
+    "Type / Technology": "HIT Bifacial",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 32,900"
+  },
+  {
+    "Brand": "Trina",
+    "Model / Series": "N-type Bifacial",
+    "Power Capacity (Watts)": "720W",
+    "Type / Technology": "N-type Bifacial",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 31,680"
+  },
+  {
+    "Brand": "Yingli",
+    "Model / Series": "N-type Bifacial",
+    "Power Capacity (Watts)": "590W",
+    "Type / Technology": "N-type Bifacial",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 25,370"
+  },
+  {
+    "Brand": "ZN Shine",
+    "Model / Series": "N-type Bifacial",
+    "Power Capacity (Watts)": "585W",
+    "Type / Technology": "N-type Bifacial",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 25,740"
+  },
+  {
+    "Brand": "Astronergy",
+    "Model / Series": "N-type Bifacial",
+    "Power Capacity (Watts)": "585W",
+    "Type / Technology": "N-type Bifacial",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 24,360"
+  },
+  {
+    "Brand": "Astronergy",
+    "Model / Series": "N-type Bifacial",
+    "Power Capacity (Watts)": "590W",
+    "Type / Technology": "N-type Bifacial",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 25,410"
+  },
+  {
+    "Brand": "Astronergy",
+    "Model / Series": "N-type Bifacial",
+    "Power Capacity (Watts)": "605W",
+    "Type / Technology": "N-type Bifacial",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 27,140"
+  },
+  {
+    "Brand": "Astronergy",
+    "Model / Series": "Bifacial",
+    "Power Capacity (Watts)": "610W",
+    "Type / Technology": "Bifacial",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 26,230"
+  },
+  {
+    "Brand": "Astronergy",
+    "Model / Series": "N-type Bifacial",
+    "Power Capacity (Watts)": "615W",
+    "Type / Technology": "N-type Bifacial",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 26,445"
+  },
+  {
+    "Brand": "Astronergy",
+    "Model / Series": "N-type Bifacial",
+    "Power Capacity (Watts)": "635W",
+    "Type / Technology": "N-type Bifacial",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 27,305"
+  },
+  {
+    "Brand": "Astronergy",
+    "Model / Series": "N-type Bifacial",
+    "Power Capacity (Watts)": "705W",
+    "Type / Technology": "N-type Bifacial",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 31,725"
+  },
+  {
+    "Brand": "Longi",
+    "Model / Series": "Hi-MO X6 Monofacial",
+    "Power Capacity (Watts)": "590W",
+    "Type / Technology": "Monofacial",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 25,370"
+  },
+  {
+    "Brand": "Tongwei",
+    "Model / Series": "N-type Bifacial",
+    "Power Capacity (Watts)": "585W",
+    "Type / Technology": "N-type Bifacial",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 25,155"
+  },
+  {
+    "Brand": "Tongwei",
+    "Model / Series": "N-type Bifacial",
+    "Power Capacity (Watts)": "590W",
+    "Type / Technology": "N-type Bifacial",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 25,370"
+  },
+  {
+    "Brand": "Yingli",
+    "Model / Series": "N-type Bifacial",
+    "Power Capacity (Watts)": "615W",
+    "Type / Technology": "N-type Bifacial",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 26,445"
+  },
+  {
+    "Brand": "Yingli",
+    "Model / Series": "N-type Bifacial",
+    "Power Capacity (Watts)": "705W",
+    "Type / Technology": "N-type Bifacial",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 30,315"
+  },
+  {
+    "Brand": "Aiko",
+    "Model / Series": "Mono Facial",
+    "Power Capacity (Watts)": "625W",
+    "Type / Technology": "Monofacial",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 25,000"
+  },
+  {
+    "Brand": "Aiko",
+    "Model / Series": "Bifacial",
+    "Power Capacity (Watts)": "625W",
+    "Type / Technology": "Bifacial",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 29,375"
+  },
+  {
+    "Brand": "Hanersun",
+    "Model / Series": "N Type Bifacial",
+    "Power Capacity (Watts)": "620W",
+    "Type / Technology": "N-type Bifacial",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 28,670"
+  },
+  {
+    "Brand": "Huasun",
+    "Model / Series": "Bifacial",
+    "Power Capacity (Watts)": "680W",
+    "Type / Technology": "Bifacial",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 31,280"
+  },
+  {
+    "Brand": "Longi",
+    "Model / Series": "Hi-MO X7 Bifacial",
+    "Power Capacity (Watts)": "590W",
+    "Type / Technology": "Bifacial",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 26,550"
+  },
+  {
+    "Brand": "Tongwei",
+    "Model / Series": "N-type Bifacial",
+    "Power Capacity (Watts)": "615W",
+    "Type / Technology": "N-type Bifacial",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 26,445"
+  },
+  {
+    "Brand": "Canadian",
+    "Model / Series": "N-type BiFacial",
+    "Power Capacity (Watts)": "585W",
+    "Type / Technology": "N-type Bifacial",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 27,495"
+  },
+  {
+    "Brand": "Canadian",
+    "Model / Series": "N-type Bifacial",
+    "Power Capacity (Watts)": "590W",
+    "Type / Technology": "N-type Bifacial",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 27,730"
+  },
+  {
+    "Brand": "Canadian",
+    "Model / Series": "N-type BiFacial",
+    "Power Capacity (Watts)": "610W",
+    "Type / Technology": "N-type Bifacial",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 28,670"
+  },
+  {
+    "Brand": "Canadian",
+    "Model / Series": "N-type BiFacial",
+    "Power Capacity (Watts)": "615W",
+    "Type / Technology": "N-type Bifacial",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 28,905"
+  },
+  {
+    "Brand": "Canadian",
+    "Model / Series": "N-type BiFacial",
+    "Power Capacity (Watts)": "620W",
+    "Type / Technology": "N-type Bifacial",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 29,140"
+  },
+  {
+    "Brand": "Canadian",
+    "Model / Series": "N-type BiFacial",
+    "Power Capacity (Watts)": "630W",
+    "Type / Technology": "N-type Bifacial",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 29,610"
+  },
+  {
+    "Brand": "Canadian",
+    "Model / Series": "N-type Bifacial",
+    "Power Capacity (Watts)": "700W",
+    "Type / Technology": "N-type Bifacial",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 33,600"
+  },
+  {
+    "Brand": "Canadian",
+    "Model / Series": "N-type Bifacial",
+    "Power Capacity (Watts)": "705W",
+    "Type / Technology": "N-type Bifacial",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 33,840"
+  },
+  {
+    "Brand": "Canadian",
+    "Model / Series": "N-type Bifacial",
+    "Power Capacity (Watts)": "710W",
+    "Type / Technology": "N-type Bifacial",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 34,080"
+  },
+  {
+    "Brand": "JA Solar",
+    "Model / Series": "N-type Bifacial",
+    "Power Capacity (Watts)": "585W",
+    "Type / Technology": "N-type Bifacial",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 25,155"
+  },
+  {
+    "Brand": "JA Solar",
+    "Model / Series": "N-type Bifacial",
+    "Power Capacity (Watts)": "590W",
+    "Type / Technology": "N-type Bifacial",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 25,370"
+  },
+  {
+    "Brand": "JA Solar",
+    "Model / Series": "N-type BiFacial",
+    "Power Capacity (Watts)": "605W",
+    "Type / Technology": "N-type Bifacial",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 26,015"
+  },
+  {
+    "Brand": "JA Solar",
+    "Model / Series": "N-type Bifacial",
+    "Power Capacity (Watts)": "610W",
+    "Type / Technology": "N-type Bifacial",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 26,630"
+  },
+  {
+    "Brand": "JA Solar",
+    "Model / Series": "N-type Bifacial",
+    "Power Capacity (Watts)": "705W",
+    "Type / Technology": "N-type Bifacial",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 31,725"
+  },
+  {
+    "Brand": "JA Solar",
+    "Model / Series": "N-type Bifacial",
+    "Power Capacity (Watts)": "710W",
+    "Type / Technology": "N-type Bifacial",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 31,950"
+  },
+  {
+    "Brand": "Jinko",
+    "Model / Series": "BDX N-type Bifacial",
+    "Power Capacity (Watts)": "585W",
+    "Type / Technology": "N-type Bifacial",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 27,495"
+  },
+  {
+    "Brand": "Jinko",
+    "Model / Series": "Monofacial",
+    "Power Capacity (Watts)": "585W",
+    "Type / Technology": "Monofacial",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 27,495"
+  },
+  {
+    "Brand": "Longi",
+    "Model / Series": "HiMO X7 BiFacial",
+    "Power Capacity (Watts)": "605W",
+    "Type / Technology": "Bifacial",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 27,225"
+  },
+  {
+    "Brand": "Longi",
+    "Model / Series": "HiMO X7 N-type Bifacial",
+    "Power Capacity (Watts)": "610W",
+    "Type / Technology": "N-type Bifacial",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 27,450"
+  },
+  {
+    "Brand": "Longi",
+    "Model / Series": "Hi-MO 7 Bifacial",
+    "Power Capacity (Watts)": "615W",
+    "Type / Technology": "Bifacial",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 27,675"
+  },
+  {
+    "Brand": "Longi",
+    "Model / Series": "Hi MO X10 Monofacial",
+    "Power Capacity (Watts)": "640W",
+    "Type / Technology": "Monofacial",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 26,240"
+  },
+  {
+    "Brand": "Longi",
+    "Model / Series": "Hi-MO X10 Bifacial",
+    "Power Capacity (Watts)": "640W",
+    "Type / Technology": "Bifacial",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 30,720"
+  },
+  {
+    "Brand": "Longi",
+    "Model / Series": "Hi-MO X10 Monofacial",
+    "Power Capacity (Watts)": "645W",
+    "Type / Technology": "Monofacial",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 26,445"
+  },
+  {
+    "Brand": "Longi",
+    "Model / Series": "Hi MO X10 Bifacial",
+    "Power Capacity (Watts)": "645W",
+    "Type / Technology": "Bifacial",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 30,960"
+  },
+  {
+    "Brand": "Mesol",
+    "Model / Series": "Alpha N-type Bifacial",
+    "Power Capacity (Watts)": "585W",
+    "Type / Technology": "N-type Bifacial",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 25,155"
+  },
+  {
+    "Brand": "Mesol",
+    "Model / Series": "Alpha N-type Bifacial",
+    "Power Capacity (Watts)": "620W",
+    "Type / Technology": "N-type Bifacial",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 26,660"
+  },
+  {
+    "Brand": "Mesol",
+    "Model / Series": "Alpha N-type Bifacial",
+    "Power Capacity (Watts)": "710W",
+    "Type / Technology": "N-type Bifacial",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 30,530"
+  },
+  {
+    "Brand": "Trina",
+    "Model / Series": "N-type Bifacial",
+    "Power Capacity (Watts)": "585W",
+    "Type / Technology": "N-type Bifacial",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 25,740"
+  },
+  {
+    "Brand": "Trina",
+    "Model / Series": "N-type Bifacial",
+    "Power Capacity (Watts)": "590W",
+    "Type / Technology": "N-type Bifacial",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 25,960"
+  },
+  {
+    "Brand": "Trina",
+    "Model / Series": "N-type Bifacial",
+    "Power Capacity (Watts)": "610W",
+    "Type / Technology": "N-type Bifacial",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 26,840"
+  },
+  {
+    "Brand": "Trina",
+    "Model / Series": "N-type Bifacial",
+    "Power Capacity (Watts)": "615W",
+    "Type / Technology": "N-type Bifacial",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 27,060"
+  },
+  {
+    "Brand": "Trina",
+    "Model / Series": "N-type Bifacial",
+    "Power Capacity (Watts)": "620W",
+    "Type / Technology": "N-type Bifacial",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 27,280"
+  },
+  {
+    "Brand": "Trina",
+    "Model / Series": "N-type Bifacial",
+    "Power Capacity (Watts)": "625W",
+    "Type / Technology": "N-type Bifacial",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 27,500"
+  },
+  {
+    "Brand": "Trina",
+    "Model / Series": "N-type Bifacial",
+    "Power Capacity (Watts)": "710W",
+    "Type / Technology": "N-type Bifacial",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 31,950"
+  },
+  {
+    "Brand": "Jinko",
+    "Model / Series": "BiFacial",
+    "Power Capacity (Watts)": "585W",
+    "Type / Technology": "Bifacial",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 27,495"
+  },
+  {
+    "Brand": "Jinko",
+    "Model / Series": "N-type BiFacial",
+    "Power Capacity (Watts)": "590W",
+    "Type / Technology": "N-type Bifacial",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 27,730"
+  },
+  {
+    "Brand": "Jinko",
+    "Model / Series": "Monofacial",
+    "Power Capacity (Watts)": "595W",
+    "Type / Technology": "Monofacial",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 27,370"
+  },
+  {
+    "Brand": "Jinko",
+    "Model / Series": "N-type Bifacial",
+    "Power Capacity (Watts)": "610W",
+    "Type / Technology": "N-type Bifacial",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 28,670"
+  },
+  {
+    "Brand": "Jinko",
+    "Model / Series": "N-type Bifacial",
+    "Power Capacity (Watts)": "615W",
+    "Type / Technology": "N-type Bifacial",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 28,905"
+  },
+  {
+    "Brand": "Jinko",
+    "Model / Series": "N-type Bifacial",
+    "Power Capacity (Watts)": "715W",
+    "Type / Technology": "N-type Bifacial",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 34,320"
+  },
+  {
+    "Brand": "Osda",
+    "Model / Series": "N-type Bifacial",
+    "Power Capacity (Watts)": "585W",
+    "Type / Technology": "N-type Bifacial",
+    "Grade": "A Grade",
+    "Price in PKR (Per Panel)": "PKR 25,155"
+  }
 ]
