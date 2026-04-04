@@ -1,233 +1,303 @@
 [
-  {
-    "Brand": "Astro Energy",
-    "Model / Series": "N-type Bifacial 585W",
-    "Power Capacity (Watts)": "585W",
-    "Type / Technology": "N-type Bifacial",
-    "Price in PKR (Per Panel)": "Not specified"
-  },
-  {
-    "Brand": "Astro Energy",
-    "Model / Series": "N-type Bifacial 605W",
-    "Power Capacity (Watts)": "605W",
-    "Type / Technology": "N-type Bifacial",
-    "Price in PKR (Per Panel)": "Not specified"
-  },
-  {
-    "Brand": "Astro Energy",
-    "Model / Series": "N-type Bifacial 610W",
-    "Power Capacity (Watts)": "610W",
-    "Type / Technology": "N-type Bifacial",
-    "Price in PKR (Per Panel)": "Not specified"
-  },
-  {
-    "Brand": "Canadian Solar",
-    "Model / Series": "TOPCON N-Type Bifacial",
-    "Power Capacity (Watts)": "585W",
-    "Type / Technology": "N-type Bifacial",
-    "Price in PKR (Per Panel)": "PKR 21,060"
-  },
-  {
-    "Brand": "Canadian Solar",
-    "Model / Series": "TOPCON N-Type Bifacial",
-    "Power Capacity (Watts)": "590W",
-    "Type / Technology": "N-type Bifacial",
-    "Price in PKR (Per Panel)": "PKR 21,240"
-  },
-  {
-    "Brand": "Canadian Solar",
-    "Model / Series": "TOPCON N-Type Bifacial",
-    "Power Capacity (Watts)": "615W",
-    "Type / Technology": "N-type Bifacial",
-    "Price in PKR (Per Panel)": "PKR 22,140"
-  },
-  {
-    "Brand": "Canadian Solar",
-    "Model / Series": "TOPCON N-Type Bifacial",
-    "Power Capacity (Watts)": "620W",
-    "Type / Technology": "N-type Bifacial",
-    "Price in PKR (Per Panel)": "PKR 22,320"
-  },
-  {
-    "Brand": "Canadian Solar",
-    "Model / Series": "TOPCON N-Type Bifacial",
-    "Power Capacity (Watts)": "710W",
-    "Type / Technology": "N-type Bifacial",
-    "Price in PKR (Per Panel)": "PKR 24,850"
-  },
-  {
-    "Brand": "Huasun",
-    "Model / Series": "N/A",
-    "Power Capacity (Watts)": "710W",
-    "Type / Technology": "N/A",
-    "Price in PKR (Per Panel)": "PKR 23,430"
-  },
-  {
-    "Brand": "JA Solar",
-    "Model / Series": "N-type Bifacial",
-    "Power Capacity (Watts)": "585W",
-    "Type / Technology": "N-type Bifacial",
-    "Price in PKR (Per Panel)": "PKR 19,012"
-  },
-  {
-    "Brand": "JA Solar",
-    "Model / Series": "N-type Bifacial",
-    "Power Capacity (Watts)": "610W",
-    "Type / Technology": "N-type Bifacial",
-    "Price in PKR (Per Panel)": "PKR 19,825"
-  },
-  {
-    "Brand": "JA Solar",
-    "Model / Series": "JAM72S30",
-    "Power Capacity (Watts)": "550W-585W",
-    "Type / Technology": "Mono PERC",
-    "Price in PKR (Per Panel)": "PKR 16,300 (approx)"
-  },
-  {
-    "Brand": "Jinko Solar",
-    "Model / Series": "N-type Bifacial",
-    "Power Capacity (Watts)": "585W",
-    "Type / Technology": "N-type Bifacial",
-    "Price in PKR (Per Panel)": "PKR 19,743 - 20,182"
-  },
-  {
-    "Brand": "Jinko Solar",
-    "Model / Series": "P-type Bifacial",
-    "Power Capacity (Watts)": "540W",
-    "Type / Technology": "P-type Bifacial",
-    "Price in PKR (Per Panel)": "PKR 16,200"
-  },
-  {
-    "Brand": "Jinko Solar",
-    "Model / Series": "Tiger Neo N-Type",
-    "Power Capacity (Watts)": "565W-585W",
-    "Type / Technology": "N-type",
-    "Price in PKR (Per Panel)": "PKR 28-34 per watt"
-  },
-  {
-    "Brand": "Jinko Solar",
-    "Model / Series": "20x Type A Grade",
-    "Power Capacity (Watts)": "655W",
-    "Type / Technology": "N/A",
-    "Price in PKR (Per Panel)": "PKR 22,542"
-  },
-  {
-    "Brand": "Jinko Solar",
-    "Model / Series": "Hot 3 Type A Grade",
-    "Power Capacity (Watts)": "720W",
-    "Type / Technology": "N/A",
-    "Price in PKR (Per Panel)": "PKR 26,640"
-  },
-  {
-    "Brand": "Longi Solar",
-    "Model / Series": "Hi-MO 7",
-    "Power Capacity (Watts)": "585W",
-    "Type / Technology": "N-type Bifacial",
-    "Price in PKR (Per Panel)": "PKR 19,175"
-  },
-  {
-    "Brand": "Longi Solar",
-    "Model / Series": "Hi-MO 7",
-    "Power Capacity (Watts)": "610W",
-    "Type / Technology": "Double Glass N-type",
-    "Price in PKR (Per Panel)": "PKR 20,740"
-  },
-  {
-    "Brand": "Longi Solar",
-    "Model / Series": "Hi-MO 7",
-    "Power Capacity (Watts)": "615W",
-    "Type / Technology": "Bifacial",
-    "Price in PKR (Per Panel)": "PKR 20,910"
-  },
-  {
-    "Brand": "Longi Solar",
-    "Model / Series": "HiMo X10",
-    "Power Capacity (Watts)": "640W",
-    "Type / Technology": "Monofacial",
-    "Price in PKR (Per Panel)": "PKR 23,680"
-  },
-  {
-    "Brand": "Longi Solar",
-    "Model / Series": "HiMo X10",
-    "Power Capacity (Watts)": "640W",
-    "Type / Technology": "Bifacial",
-    "Price in PKR (Per Panel)": "PKR 24,320"
-  },
-  {
-    "Brand": "Longi Solar",
-    "Model / Series": "HiMo X10",
-    "Power Capacity (Watts)": "645W",
-    "Type / Technology": "Bifacial",
-    "Price in PKR (Per Panel)": "PKR 24,510"
-  },
-  {
-    "Brand": "Longi Solar",
-    "Model / Series": "LR5-72HTH MonoPERC",
-    "Power Capacity (Watts)": "565W-585W",
-    "Type / Technology": "Mono PERC",
-    "Price in PKR (Per Panel)": "PKR 17,600"
-  },
-  {
-    "Brand": "Longi Solar",
-    "Model / Series": "Hi-Mo 6 Poly",
-    "Power Capacity (Watts)": "585W",
-    "Type / Technology": "Polycrystalline",
-    "Price in PKR (Per Panel)": "PKR 22,200"
-  },
-  {
-    "Brand": "Maysun",
-    "Model / Series": "N/A",
-    "Power Capacity (Watts)": "615W",
-    "Type / Technology": "A Grade",
-    "Price in PKR (Per Panel)": "Not specified"
-  },
-  {
-    "Brand": "Osda Energy",
-    "Model / Series": "N/A",
-    "Power Capacity (Watts)": "585W",
-    "Type / Technology": "N-type",
-    "Price in PKR (Per Panel)": "PKR 17,842"
-  },
-  {
-    "Brand": "RENA Solar",
-    "Model / Series": "N/A",
-    "Power Capacity (Watts)": "585W",
-    "Type / Technology": "N-type Bifacial A Grade",
-    "Price in PKR (Per Panel)": "PKR 17,257"
-  },
-  {
-    "Brand": "Risen",
-    "Model / Series": "N/A",
-    "Power Capacity (Watts)": "585W",
-    "Type / Technology": "N-type TOPCon",
-    "Price in PKR (Per Panel)": "Not specified"
-  },
-  {
-    "Brand": "TW Solar",
-    "Model / Series": "N/A",
-    "Power Capacity (Watts)": "585W",
-    "Type / Technology": "N-type",
-    "Price in PKR (Per Panel)": "Not specified"
-  },
-  {
-    "Brand": "Trina Solar",
-    "Model / Series": "N/A",
-    "Power Capacity (Watts)": "610W",
-    "Type / Technology": "N-type Monocrystalline",
-    "Price in PKR (Per Panel)": "PKR 19,306"
-  },
-  {
-    "Brand": "Trina Solar",
-    "Model / Series": "Various",
-    "Power Capacity (Watts)": "330W-550W",
-    "Type / Technology": "Mono/Poly",
-    "Price in PKR (Per Panel)": "PKR 9,200 - 18,000"
-  },
-  {
-    "Brand": "ZN Shine",
-    "Model / Series": "N/A",
-    "Power Capacity (Watts)": "585W",
-    "Type / Technology": "Bifacial A Grade",
-    "Price in PKR (Per Panel)": "PKR 17,220"
-  }
+{
+"Brand": "Trina",
+"Model / Series": "N-type A grade",
+"Power Capacity (Watts)": "610W",
+"Type / Technology": "N-type",
+"Price in PKR (Per Panel)": "PKR 25,620"
+},
+{
+"Brand": "Osda Energy",
+"Model / Series": "Tier 1 A grade",
+"Power Capacity (Watts)": "585W",
+"Type / Technology": "N-type",
+"Price in PKR (Per Panel)": "PKR 23,400"
+},
+{
+"Brand": "ZN Shine",
+"Model / Series": "A grade bifacial",
+"Power Capacity (Watts)": "585W",
+"Type / Technology": "Bifacial",
+"Price in PKR (Per Panel)": "PKR 22,522"
+},
+{
+"Brand": "Maysun",
+"Model / Series": "A grade",
+"Power Capacity (Watts)": "615W",
+"Type / Technology": "A grade",
+"Price in PKR (Per Panel)": "PKR 23,985"
+},
+{
+"Brand": "RENA",
+"Model / Series": "Bifacial N-type A grade",
+"Power Capacity (Watts)": "585W",
+"Type / Technology": "Bifacial N-type",
+"Price in PKR (Per Panel)": "PKR 24,277"
+},
+{
+"Brand": "Huasun",
+"Model / Series": "N/A",
+"Power Capacity (Watts)": "710W",
+"Type / Technology": "Unknown",
+"Price in PKR (Per Panel)": "PKR 28,400"
+},
+{
+"Brand": "Astro Energy",
+"Model / Series": "N-type Bifacial",
+"Power Capacity (Watts)": "585W",
+"Type / Technology": "N-type Bifacial",
+"Price in PKR (Per Panel)": "PKR 24,570"
+},
+{
+"Brand": "Astro Energy",
+"Model / Series": "N-type Bifacial",
+"Power Capacity (Watts)": "605W",
+"Type / Technology": "N-type Bifacial",
+"Price in PKR (Per Panel)": "PKR 24,805"
+},
+{
+"Brand": "Astro Energy",
+"Model / Series": "N-type Bifacial",
+"Power Capacity (Watts)": "610W",
+"Type / Technology": "N-type Bifacial",
+"Price in PKR (Per Panel)": "PKR 25,010"
+},
+{
+"Brand": "Longi",
+"Model / Series": "Hi-Mo 6 Single Glass",
+"Power Capacity (Watts)": "565-585W",
+"Type / Technology": "Monocrystalline",
+"Price in PKR (Per Panel)": "PKR 42 per watt"
+},
+{
+"Brand": "Longi",
+"Model / Series": "Hi-Mo 7 Bifacial",
+"Power Capacity (Watts)": "585W",
+"Type / Technology": "N-type Bifacial",
+"Price in PKR (Per Panel)": "PKR 24,863"
+},
+{
+"Brand": "Longi",
+"Model / Series": "Hi-Mo 7 Double Glass",
+"Power Capacity (Watts)": "610W",
+"Type / Technology": "N-type Double Glass",
+"Price in PKR (Per Panel)": "PKR 25,925"
+},
+{
+"Brand": "Longi",
+"Model / Series": "Himo X10 HPBC 2.0 Double Technology",
+"Power Capacity (Watts)": "645W",
+"Type / Technology": "HPBC",
+"Price in PKR (Per Panel)": "PKR 27,735"
+},
+{
+"Brand": "Longi",
+"Model / Series": "Himo X10 HPBC 2.0 Monofacial",
+"Power Capacity (Watts)": "640W",
+"Type / Technology": "HPBC Monofacial",
+"Price in PKR (Per Panel)": "PKR 27,200"
+},
+{
+"Brand": "JA Solar",
+"Model / Series": "N-type Bifacial",
+"Power Capacity (Watts)": "585W",
+"Type / Technology": "N-type Bifacial",
+"Price in PKR (Per Panel)": "PKR 24,570"
+},
+{
+"Brand": "JA Solar",
+"Model / Series": "N-type Bifacial",
+"Power Capacity (Watts)": "610W",
+"Type / Technology": "N-type Bifacial",
+"Price in PKR (Per Panel)": "PKR 25,620"
+},
+{
+"Brand": "JA Solar",
+"Model / Series": "Single Glass A grade",
+"Power Capacity (Watts)": "550W",
+"Type / Technology": "Monofacial",
+"Price in PKR (Per Panel)": "PKR 14,850"
+},
+{
+"Brand": "JA Solar",
+"Model / Series": "Single Glass",
+"Power Capacity (Watts)": "565W",
+"Type / Technology": "Monofacial",
+"Price in PKR (Per Panel)": "PKR 15,255"
+},
+{
+"Brand": "JA Solar",
+"Model / Series": "Bifacial",
+"Power Capacity (Watts)": "710W",
+"Type / Technology": "Bifacial",
+"Price in PKR (Per Panel)": "PKR 29,820"
+},
+{
+"Brand": "Jinko",
+"Model / Series": "N type Monofacial",
+"Power Capacity (Watts)": "585W",
+"Type / Technology": "N-type Monofacial",
+"Price in PKR (Per Panel)": "PKR 25,450"
+},
+{
+"Brand": "Jinko",
+"Model / Series": "N type Bifacial",
+"Power Capacity (Watts)": "585W",
+"Type / Technology": "N-type Bifacial",
+"Price in PKR (Per Panel)": "PKR 25,880"
+},
+{
+"Brand": "Jinko",
+"Model / Series": "20x type A grade",
+"Power Capacity (Watts)": "635W",
+"Type / Technology": "Unknown",
+"Price in PKR (Per Panel)": "PKR 27,900"
+},
+{
+"Brand": "Jinko",
+"Model / Series": "Hot 3 type",
+"Power Capacity (Watts)": "720W",
+"Type / Technology": "Unknown",
+"Price in PKR (Per Panel)": "PKR 32,400"
+},
+{
+"Brand": "Canadian Solar",
+"Model / Series": "Topcon",
+"Power Capacity (Watts)": "585W",
+"Type / Technology": "TOPCON N-type",
+"Price in PKR (Per Panel)": "PKR 25,740"
+},
+{
+"Brand": "Canadian Solar",
+"Model / Series": "HJT",
+"Power Capacity (Watts)": "650W",
+"Type / Technology": "HJT",
+"Price in PKR (Per Panel)": "PKR 28,275"
+},
+{
+"Brand": "Canadian Solar",
+"Model / Series": "TOPCON",
+"Power Capacity (Watts)": "710W",
+"Type / Technology": "TOPCON",
+"Price in PKR (Per Panel)": "PKR 31,240"
+},
+{
+"Brand": "Canadian Solar",
+"Model / Series": "TOPCON N Type Bifacial",
+"Power Capacity (Watts)": "615W",
+"Type / Technology": "N-type Bifacial",
+"Price in PKR (Per Panel)": "PKR 26,750"
+},
+{
+"Brand": "Canadian Solar",
+"Model / Series": "TOPCON N Type Bifacial",
+"Power Capacity (Watts)": "610W",
+"Type / Technology": "N-type Bifacial",
+"Price in PKR (Per Panel)": "PKR 26,535"
+},
+{
+"Brand": "Astronergy",
+"Model / Series": "N-type Bifacial",
+"Power Capacity (Watts)": "585W",
+"Type / Technology": "N-type Bifacial",
+"Price in PKR (Per Panel)": "PKR 24,453"
+},
+{
+"Brand": "Astronergy",
+"Model / Series": "N-type Bifacial",
+"Power Capacity (Watts)": "605W",
+"Type / Technology": "N-type Bifacial",
+"Price in PKR (Per Panel)": "PKR 25,290"
+},
+{
+"Brand": "Astronergy",
+"Model / Series": "N-type Bifacial",
+"Power Capacity (Watts)": "615W",
+"Type / Technology": "N-type Bifacial",
+"Price in PKR (Per Panel)": "PKR 26,322"
+},
+{
+"Brand": "Astronergy",
+"Model / Series": "N-type Bifacial",
+"Power Capacity (Watts)": "620W",
+"Type / Technology": "N-type Bifacial",
+"Price in PKR (Per Panel)": "PKR 26,536"
+},
+{
+"Brand": "Canadian Solar",
+"Model / Series": "Bifacial",
+"Power Capacity (Watts)": "580W",
+"Type / Technology": "Bifacial",
+"Price in PKR (Per Panel)": "PKR 26,450"
+},
+{
+"Brand": "Canadian Solar",
+"Model / Series": "Bifacial",
+"Power Capacity (Watts)": "585W",
+"Type / Technology": "Bifacial",
+"Price in PKR (Per Panel)": "PKR 26,675"
+},
+{
+"Brand": "Canadian Solar",
+"Model / Series": "Bifacial",
+"Power Capacity (Watts)": "590W",
+"Type / Technology": "Bifacial",
+"Price in PKR (Per Panel)": "PKR 26,904"
+},
+{
+"Brand": "Canadian Solar",
+"Model / Series": "Bifacial",
+"Power Capacity (Watts)": "615W",
+"Type / Technology": "Bifacial",
+"Price in PKR (Per Panel)": "PKR 28,045"
+},
+{
+"Brand": "JA Solar",
+"Model / Series": "Deep Blue 3 Pro Bifacial",
+"Power Capacity (Watts)": "585W",
+"Type / Technology": "Bifacial",
+"Price in PKR (Per Panel)": "PKR 24,662"
+},
+{
+"Brand": "JA Solar",
+"Model / Series": "Deep Blue 3 Pro Bifacial",
+"Power Capacity (Watts)": "590W",
+"Type / Technology": "Bifacial",
+"Price in PKR (Per Panel)": "PKR 24,662"
+},
+{
+"Brand": "JA Solar",
+"Model / Series": "Deep Blue 4 Pro Bifacial",
+"Power Capacity (Watts)": "700W",
+"Type / Technology": "Bifacial",
+"Price in PKR (Per Panel)": "PKR 26,675"
+},
+{
+"Brand": "JA Solar",
+"Model / Series": "Deep Blue 4 Pro Bifacial",
+"Power Capacity (Watts)": "720W",
+"Type / Technology": "Bifacial",
+"Price in PKR (Per Panel)": "PKR 26,675"
+},
+{
+"Brand": "Jinko",
+"Model / Series": "Tiger Neo N-Type Bifacial Dual Glass",
+"Power Capacity (Watts)": "590W",
+"Type / Technology": "N-type Bifacial",
+"Price in PKR (Per Panel)": "PKR 25,900"
+},
+{
+"Brand": "Longi",
+"Model / Series": "Himo Xio Monofacial",
+"Power Capacity (Watts)": "635W",
+"Type / Technology": "Monofacial",
+"Price in PKR (Per Panel)": "PKR 27,904"
+},
+{
+"Brand": "Longi",
+"Model / Series": "Himo Xio Monofacial",
+"Power Capacity (Watts)": "640W",
+"Type / Technology": "Monofacial",
+"Price in PKR (Per Panel)": "PKR 27,904"
+}
 ]
